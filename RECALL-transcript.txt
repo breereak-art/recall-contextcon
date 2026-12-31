@@ -1,0 +1,24 @@
+RECALL  /  Narrated demo
+77 seconds · Synthetic English narration · Original instrumental score and interface cues
+
+00:00  It's day twenty-four. Would you issue this refund? Support already said yes, based on a thirty-day window.
+
+00:08  But starting December first, the limit was fourteen days. Orders placed before December first still qualify for thirty days.
+
+00:16  One agent saved the approved correction in Meko Cloud. A second agent retrieved that live context and checked the exact wording.
+
+00:26  Order B1 was still queued under the old rule. RECALL pauses the refund and sends the original promise for review.
+
+00:35  Now look at A1. Same request, earlier purchase. The original promise stands. One payment.
+
+00:43  C1 had already been paid. RECALL flagged it for review. No second payment.
+
+00:51  In our comparison, new answers changed, but old tasks didn't. RECALL caught six stale refunds before they went through.
+
+01:00  After an upload error, a separate process finished saving the decisions. We verified all thirty-one remote turns. One correction, thirty decisions.
+
+01:09  You can inspect each decision offline. The refund gate used simulated payments. No money moved.
+
+EXPORT CHECKS
+The compressed H.264 stream matched the silent original by SHA-256. All 1,848 frames and original burned-in summary captions were retained. Narration was checked by listening to the entire decoded film in five segments. The local comparison is a rules-based simulation. The Meko retrieval and subsequent readback are from the recorded Cloud run.
+Video and audio duration 77.000 s each. Stereo AAC at 48 kHz. FFmpeg EBU R128 decoded loudness −16.2 LUFS, range 3.4 LU, true peak −1.7 dBTP. Samples at or above full scale 0. First and last half-second RMS -23.22 and -39.91 dBFS.

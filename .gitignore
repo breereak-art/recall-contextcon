@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+recall.db
+.env
+cloud-*/
+!live-proof/

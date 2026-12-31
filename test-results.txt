@@ -1,0 +1,23 @@
+test_labels (test.Test.test_labels) ... ok
+test_race (test.Test.test_race) ... ok
+test_restart (test.Test.test_restart) ... ok
+test_contract (test_transport.Envelopes.test_contract) ... ok
+test_changed_limit (test_audit.Decisions.test_changed_limit) ... ok
+test_context (test_audit.Decisions.test_context) ... ok
+test_suite (test_audit.Decisions.test_suite) ... ok
+test_walkthrough_matches_archive (test_release.Release.test_walkthrough_matches_archive) ... ok
+test_wrong_approval_rejected (test_release.Release.test_wrong_approval_rejected) ... ok
+test_wrong_remote_match_rejected (test_release.Release.test_wrong_remote_match_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 7.794s
+
+OK
+8 fixtures · precision 1.0 recall 1.0
+50 races, 0 stale commits, 50 unaffected refunds
+correction 241 ms to dispatch, 278 whitespace tokens
+future 461 ms to dispatch, 241 whitespace tokens
+PASS • evidence hashes, cross-session retrieval, 30 unique remote matches, 24 ledger payouts, 6 blocks and 6 reviews
+PASS / recorded page, 9-step replay, restart, back, 30 records, filters, empty state, A1/B1/C1 drilldowns, no database route
+correction page JS + HTTP passed
+future page JS + HTTP passed

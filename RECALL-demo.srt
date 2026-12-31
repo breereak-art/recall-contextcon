@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:04,000
+A day-24 refund is queued.
+
+2
+00:00:04,000 --> 00:00:08,000
+Support relied on the old 30-day rule.
+
+3
+00:00:08,000 --> 00:00:12,000
+The correction cuts the window to 14 days.
+
+4
+00:00:12,000 --> 00:00:16,000
+Earlier purchases keep their original rights.
+
+5
+00:00:16,000 --> 00:00:21,000
+A second worker searches Meko Cloud.
+
+6
+00:00:21,000 --> 00:00:26,000
+The exact approved clause passes its hash check.
+
+7
+00:00:26,000 --> 00:00:30,000
+B1 tries to pay under the stale rule.
+
+8
+00:00:30,000 --> 00:00:35,000
+The gate stops it before the ledger changes.
+
+9
+00:00:35,000 --> 00:00:39,000
+A1 was purchased before the cutoff.
+
+10
+00:00:39,000 --> 00:00:43,000
+The gate honors the original promise.
+
+11
+00:00:43,000 --> 00:00:47,000
+C1 was already paid.
+
+12
+00:00:47,000 --> 00:00:51,000
+Review the exception. Never pay twice.
+
+13
+00:00:51,000 --> 00:00:55,000
+Shared context alone leaves this queue unchanged.
+
+14
+00:00:55,000 --> 00:01:00,000
+Rechecking pending work stops six stale payouts.
+
+15
+00:01:00,000 --> 00:01:04,000
+A separate process resumes the upload.
+
+16
+00:01:04,000 --> 00:01:09,000
+Meko returns all 30 decisions with no duplicates.
+
+17
+00:01:09,000 --> 00:01:13,000
+Check every decision offline.
+
+18
+00:01:13,000 --> 00:01:17,000
+Real Meko retrieval. Synthetic refunds. No funds moved.
+
